@@ -1,0 +1,89 @@
+{
+  "Uporabniki": [
+    {
+      "$type": "zaposleni",
+      "JeStudent": false,
+      "Mail": "Miha.Testen@inventura.com",
+      "Ime": "Miha",
+      "Priimek": "Testen"
+    },
+    {
+      "$type": "zaposleni",
+      "JeStudent": false,
+      "Mail": "Anja.Selinsek@inventura.com",
+      "Ime": "Anja",
+      "Priimek": "Selinsek"
+    },
+    {
+      "$type": "zaposleni",
+      "JeStudent": false,
+      "Mail": "Roman.Mihelc@inventura.com",
+      "Ime": "Roman",
+      "Priimek": "Mihelc"
+    },
+    {
+      "$type": "student",
+      "JeStudent": true,
+      "Mail": "Tamara.Svitek.student@inventura.com",
+      "Vodja": {
+        "$type": "zaposleni",
+        "JeStudent": false,
+        "Mail": "Miha.Testen@inventura.com",
+        "Ime": "Miha",
+        "Priimek": "Testen"
+      },
+      "Ime": "Tamara",
+      "Priimek": "Svitek"
+    },
+    {
+      "$type": "student",
+      "JeStudent": true,
+      "Mail": "Lan.Pirman.student@inventura.com",
+      "Vodja": {
+        "$type": "zaposleni",
+        "JeStudent": false,
+        "Mail": "Roman.Mihelc@inventura.com",
+        "Ime": "Roman",
+        "Priimek": "Mihelc"
+      },
+      "Ime": "Lan",
+      "Priimek": "Pirman"
+    }
+  ],
+  "Oprema": [
+    {
+      "$type": "prenosnik",
+      "VelikostZaslona": 16,
+      "RamGB": 8,
+      "PomnilnikGB": 256,
+      "InventarnaStevilka": "20034444",
+      "Proizvajalec": "HP",
+      "Lastnik": {
+        "$type": "zaposleni",
+        "JeStudent": false,
+        "Mail": "Miha.Testen@inventura.com",
+        "Ime": "Miha",
+        "Priimek": "Testen"
+      },
+      "Model": "Elitebook",
+      "JeDodeljeno": true
+    },
+    {
+      "$type": "zaslon",
+      "VelikostZaslona": 23,
+      "InventarnaStevilka": "2003555",
+      "Proizvajalec": "Dell",
+      "Model": "Fusion",
+      "JeDodeljeno": false
+    },
+    {
+      "$type": "stacionarni",
+      "RamGB": 8,
+      "PomnilnikGB": 512,
+      "InventarnaStevilka": "20037777",
+      "Proizvajalec": "Lenovo",
+      "Model": "ThinkTower",
+      "JeDodeljeno": false
+    }
+  ]
+}

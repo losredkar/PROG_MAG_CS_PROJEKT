@@ -1,0 +1,42 @@
+C:\Users\Luka\source\repos\Inventura\bin\Debug\net9.0\Inventura.exe
+C:\Users\Luka\source\repos\Inventura\bin\Debug\net9.0\Inventura.deps.json
+C:\Users\Luka\source\repos\Inventura\bin\Debug\net9.0\Inventura.runtimeconfig.json
+C:\Users\Luka\source\repos\Inventura\bin\Debug\net9.0\Inventura.dll
+C:\Users\Luka\source\repos\Inventura\bin\Debug\net9.0\Inventura.pdb
+C:\Users\Luka\source\repos\Inventura\obj\Debug\net9.0\Inventura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luka\source\repos\Inventura\obj\Debug\net9.0\Inventura.AssemblyInfoInputs.cache
+C:\Users\Luka\source\repos\Inventura\obj\Debug\net9.0\Inventura.AssemblyInfo.cs
+C:\Users\Luka\source\repos\Inventura\obj\Debug\net9.0\Inventura.csproj.CoreCompileInputs.cache
+C:\Users\Luka\source\repos\Inventura\obj\Debug\net9.0\Inventura.dll
+C:\Users\Luka\source\repos\Inventura\obj\Debug\net9.0\refint\Inventura.dll
+C:\Users\Luka\source\repos\Inventura\obj\Debug\net9.0\Inventura.pdb
+C:\Users\Luka\source\repos\Inventura\obj\Debug\net9.0\Inventura.genruntimeconfig.cache
+C:\Users\Luka\source\repos\Inventura\obj\Debug\net9.0\ref\Inventura.dll
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.exe
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.deps.json
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.runtimeconfig.json
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.dll
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.pdb
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.AssemblyInfoInputs.cache
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.AssemblyInfo.cs
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.csproj.CoreCompileInputs.cache
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.dll
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\refint\Inventura.dll
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.pdb
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.genruntimeconfig.cache
+C:\Users\OsredkarL60\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\ref\Inventura.dll
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.AssemblyInfoInputs.cache
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.AssemblyInfo.cs
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.csproj.CoreCompileInputs.cache
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.dll
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\refint\Inventura.dll
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.pdb
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.exe
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.deps.json
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.runtimeconfig.json
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.dll
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\bin\Debug\net9.0\Inventura.pdb
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\Inventura.genruntimeconfig.cache
+C:\Users\Luka\OneDrive - Ministrstvo za digitalno preobrazbo\FAKS\MAG\Inventura\obj\Debug\net9.0\ref\Inventura.dll

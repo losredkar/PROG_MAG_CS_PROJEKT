@@ -1,0 +1,66 @@
+{
+  "Uporabniki": [
+    {
+      "$type": "zaposleni",
+      "JeStudent": false,
+      "Mail": "janez.novak@inventura.com",
+      "Ime": "janez",
+      "Priimek": "novak"
+    },
+    {
+      "$type": "zaposleni",
+      "JeStudent": false,
+      "Mail": "Jon.Breskvar@inventura.com",
+      "Ime": "Jon",
+      "Priimek": "Breskvar"
+    },
+    {
+      "$type": "student",
+      "JeStudent": true,
+      "Mail": "Jan.Testen.student@inventura.com",
+      "Vodja": {
+        "$type": "zaposleni",
+        "JeStudent": false,
+        "Mail": "Jon.Breskvar@inventura.com",
+        "Ime": "Jon",
+        "Priimek": "Breskvar"
+      },
+      "Ime": "Jan",
+      "Priimek": "Testen"
+    }
+  ],
+  "Oprema": [
+    {
+      "$type": "prenosnik",
+      "VelikostZaslona": 16,
+      "RamGB": 8,
+      "PomnilnikGB": 256,
+      "InventarnaStevilka": "20034444",
+      "Proizvajalec": "HP",
+      "Lastnik": {
+        "$type": "zaposleni",
+        "JeStudent": false,
+        "Mail": "Jon.Breskvar@inventura.com",
+        "Ime": "Jon",
+        "Priimek": "Breskvar"
+      },
+      "Model": "Elitebook",
+      "JeDodeljeno": true
+    },
+    {
+      "$type": "zaslon",
+      "VelikostZaslona": 16,
+      "InventarnaStevilka": "2003444",
+      "Proizvajalec": "HP",
+      "Lastnik": {
+        "$type": "zaposleni",
+        "JeStudent": false,
+        "Mail": "janez.novak@inventura.com",
+        "Ime": "janez",
+        "Priimek": "novak"
+      },
+      "Model": "Elitebook",
+      "JeDodeljeno": true
+    }
+  ]
+}
